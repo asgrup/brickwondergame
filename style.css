@@ -1,0 +1,55 @@
+:root{--teal:#19b8b0;--teal-d:#0e8f8a;--ink:#173b3a;--white:#fff;--font:"Fredoka","Baloo 2","Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font);color:var(--ink);background:#f4fbfa;line-height:1.6}
+a{color:var(--teal-d)}
+.bricks{background-color:var(--teal);
+ background-image:
+  radial-gradient(circle at 50% 42%,rgba(255,255,255,.28) 0 9px,transparent 10px),
+  radial-gradient(circle at 50% 56%,rgba(0,0,0,.12) 0 9px,transparent 11px),
+  linear-gradient(rgba(0,0,0,.06) 2px,transparent 2px),
+  linear-gradient(90deg,rgba(0,0,0,.06) 2px,transparent 2px);
+ background-size:40px 40px,40px 40px,40px 40px,40px 40px}
+.hero{min-height:100vh;display:flex;flex-direction:column;color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 45%,rgba(255,255,255,.18),transparent 60%);pointer-events:none}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;position:relative;z-index:2}
+.nav a{color:#fff;text-decoration:none;font-weight:600;margin-left:22px;opacity:.95}
+.nav .mini{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;margin:0}
+.nav .mini svg{width:38px;height:38px}
+.hero-main{flex:1;display:flex;align-items:center;justify-content:center;gap:4vw;padding:20px 5vw 60px;position:relative;z-index:2;flex-wrap:wrap}
+.logo-panda img,.nav .mini img,.topbar img{display:block;width:100%}.nav .mini img{width:38px;height:38px}.topbar img{width:36px;height:36px}
+.logo-panda{width:min(340px,70vw);filter:drop-shadow(0 14px 18px rgba(0,0,0,.25))}
+.title{text-align:left}
+.word{font-size:clamp(56px,11vw,128px);font-weight:800;line-height:.95;letter-spacing:1px;margin:0}
+.brickword{display:flex;gap:6px}
+.brickword span{display:inline-block;padding:0 .12em;border-radius:10px;color:#fff;position:relative;
+ text-shadow:0 4px 0 rgba(0,0,0,.25);box-shadow:inset 0 -8px 0 rgba(0,0,0,.18),0 6px 0 rgba(0,0,0,.18)}
+.brickword span::before{content:"";position:absolute;top:-10px;left:22%;width:20%;height:12px;border-radius:5px 5px 0 0;background:inherit;filter:brightness(1.08)}
+.brickword span::after{content:"";position:absolute;top:-10px;right:22%;width:20%;height:12px;border-radius:5px 5px 0 0;background:inherit;filter:brightness(1.08)}
+.b1{background:#e53935}.b2{background:#fb8c00}.b3{background:#fdd835;color:#7a5a00!important}.b4{background:#43a047}.b5{background:#1e88e5}
+.wonder{color:#fff;text-shadow:0 6px 0 rgba(0,0,0,.22);margin-top:16px}
+.tag{font-size:clamp(18px,2.4vw,26px);font-weight:600;margin:18px 0 26px;max-width:560px}
+.stores{display:flex;gap:14px;flex-wrap:wrap}
+.store{display:flex;align-items:center;gap:10px;background:#111;color:#fff;text-decoration:none;border-radius:14px;padding:10px 18px;min-width:180px;box-shadow:0 5px 0 rgba(0,0,0,.3)}
+.store small{display:block;font-size:11px;opacity:.8;line-height:1}
+.store b{font-size:19px;line-height:1.2}
+.store svg{width:28px;height:28px;fill:#fff}
+.soon{font-size:14px;opacity:.9;margin-top:10px}
+section{padding:70px 5vw}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;max-width:1100px;margin:0 auto}
+.card{background:#fff;border-radius:22px;padding:26px;box-shadow:0 8px 0 #d6eeec,0 10px 30px rgba(0,0,0,.06)}
+.card .ic{font-size:40px}
+.card h3{margin:8px 0 6px;font-size:22px}
+.card p{margin:0;color:#466}
+h2.center{text-align:center;font-size:36px;margin:0 0 34px}
+footer{background:var(--ink);color:#cfe;padding:34px 5vw;text-align:center;font-size:15px}
+footer a{color:#fff;margin:0 10px}
+.doc{max-width:860px;margin:0 auto;padding:40px 5vw 80px}
+.doc h1{font-size:40px;margin-bottom:4px}
+.doc h2{margin-top:36px;font-size:24px}
+.doc .updated{color:#688;margin-top:0}
+.topbar{padding:16px 5vw}
+.topbar a{color:#fff;text-decoration:none;font-weight:700;font-size:20px;display:inline-flex;align-items:center;gap:10px}
+.topbar svg{width:36px;height:36px}
+.lang{font-size:14px;color:#688}
+@media(max-width:700px){.title{text-align:center}.brickword,.stores{justify-content:center}.nav a.l{display:none}}
