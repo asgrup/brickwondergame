@@ -53,3 +53,12 @@ footer a{color:#fff;margin:0 10px}
 .topbar svg{width:36px;height:36px}
 .lang{font-size:14px;color:#688}
 @media(max-width:700px){.title{text-align:center}.brickword,.stores{justify-content:center}.nav a.l{display:none}}
+
+/* panda height = Brick heading top .. App Store button bottom */
+.hero-main{align-items:stretch}
+.logo-panda{width:auto;align-self:stretch;aspect-ratio:462/705;display:block}
+.logo-panda img{width:100%;height:100%;object-fit:contain;object-position:center}
+.title{position:relative;align-self:center}
+.soon{position:absolute;left:0;top:100%;margin-top:10px;white-space:nowrap}
+.nav .mini img,.topbar img{width:auto!important;height:38px}
+@media(max-width:700px){.logo-panda{align-self:center;height:300px;aspect-ratio:auto}.logo-panda img{width:auto}.title{align-self:auto}.soon{position:static}}
