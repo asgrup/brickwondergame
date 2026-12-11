@@ -1,0 +1,2 @@
+(function(){function f(){var t=document.querySelector('.title'),p=document.querySelector('.logo-panda');if(!t||!p)return;if(window.innerWidth<=700){p.style.removeProperty('--ph');return;}p.style.setProperty('--ph',Math.round(t.getBoundingClientRect().height)+'px');}
+window.addEventListener('resize',f);window.addEventListener('load',f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);f();})();
